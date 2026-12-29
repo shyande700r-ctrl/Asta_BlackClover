@@ -1,1 +1,134 @@
-<h1>Until I get what I want, I will not give up. Well, not giving up is my weapon!</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Until I get what I want, I will not give up. Well, not giving up is my weapon!</h1>
+    <h1>“Be yourself; everyone else is already taken.” — Oscar Wilde</h1>
+</body>
+<script>
+    // Sum of positive numbers
+    let arr = [10, -5, 20, -15, 30];
+
+let sum = 0;
+
+for (let i = 0; i < arr.length; i++) {
+
+    if(arr[i] > 0){
+       sum += arr[i];
+    }
+}
+console.log(sum);
+
+// Q2. Sum of even numbers
+
+let array = [10, 15, 20, 25, 30, 35];
+
+let total = 0;
+
+for(let i = 0; i < array.length; i++){
+   if(array[i] % 2 === 0){
+      total += array[i]
+   }
+}
+console.log(total);
+
+// Q3. Sum of odd numbers
+
+let digit = [11, 20, 13, 40, 15, 60];
+
+let whole = 0;
+
+for(let i = 0; i < digit.length; i++){
+    if(digit[i] % 2 !== 0){
+      whole += digit[i]
+    }
+}
+
+console.log(whole);
+
+// Q4. Sum of negative numbers
+
+let entirely = [-10, 20, -30, 40, -50];
+
+let calculate = 0;
+
+for(let i = 0; i < entirely.length; i++){
+   if(entirely[i] < 0){
+      calculate += entirely[i]
+   }
+}
+
+console.log(calculate);
+
+// Q5. Sum of elements at even indexes
+
+let aggregate = [10, 20, 30, 40, 50, 60];
+
+let absolute = 0;
+
+for(let i = 0; i < aggregate.length; i++){
+    if(i % 2 === 0){
+       absolute += i;
+    }
+}
+
+console.log(absolute);
+
+// Q6. Sum of elements greater than 20
+
+let bulk = [10, 25, 15, 40, 30, 5];
+
+let compute = 0;
+
+for(let i = 0; i < bulk.length; i++){
+   if(bulk[i] > 20){
+      compute += bulk[i];
+   }
+}
+
+console.log(compute);
+
+// Q7. Sum of squares of all elements
+
+let figure = [2, 3, 4];
+
+let inclusive = 0;
+
+for(let i = 0; i < figure.length; i++){
+    inclusive += figure[i] ** 2;
+}
+
+console.log(inclusive);
+
+// ** 2 means "raised to the power of 2" or "squared".
+
+// Q8. Find the maximum sum of two elements
+
+let grand = [10, 20, 30, 40, 50];
+
+function largest(num){
+  let largest = -Infinity;
+  let secondLargest = -Infinity;
+
+  let result = 0;
+
+  for(let i = 0; i < num.length; i++){
+      if(num[i] > largest){
+         secondLargest = largest;
+         largest = num[i];
+      }else if(num[i] < largest && num[i] > secondLargest){
+         secondLargest = num[i]
+      }
+  }
+
+  result = largest + secondLargest
+  return result;
+}
+
+console.log(largest(grand))
+</script>
+</html>
