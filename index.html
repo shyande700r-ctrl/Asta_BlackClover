@@ -130,5 +130,107 @@ function largest(num){
 }
 
 console.log(largest(grand))
+
+// JavaScript DSA – Reverse Array
+
+// Q1. Reverse an array using a for loop
+
+let invert = [10, 20, 30, 40, 50];
+
+function reverseArray(arr){
+   
+   let result = [];
+
+   for(let i = arr.length - 1; i >= 0; i--){
+      result.push(arr[i]);
+   }
+  
+   return result;
+}
+
+reverseArray(invert);
+
+
+// Reverse an array of strings.
+
+let  backtrack = ["HTML", "CSS", "JavaScript", "React"];
+
+function withdraw(arr){
+  let result = [];
+
+  for(let i = arr.length - 1; i >=0; i--){
+     result.push(arr[i]);   
+  }
+
+  return result;
+}
+
+withdraw(backtrack);
+
+// Reverse only the first half of an array.
+
+let underside = [10, 20, 30, 40, 50, 60];
+
+function overturn(arr){
+  let left = 0;
+
+  let right = Math.floor((arr.length / 2) -1);
+
+  while (left < right) {
+      let temp = arr[left];
+
+      arr[left] = arr[right];
+
+      arr[right] = temp;
+
+      left++;
+      right--
+  }
+
+  return arr;
+}
+
+console.log(overturn(underside));
+
+// Reverse only the second half of an array.
+
+let  backtracks = [10, 20, 30, 40, 50, 60];
+
+// function verso(arr){
+//   let left = 3;
+
+//   let right = arr.length - 1;
+  
+//   while (left < right) {
+//      let temp = arr[left];
+//      arr[left] = arr[right];
+//      arr[right] = temp;
+
+//      left++;
+//      right--
+//   }
+  
+//   return arr
+// }
+
+// console.log(verso(backtracks))
+
+function antithesis(arr){
+  let middle = Math.floor(arr.length / 2);
+
+  let result = arr.slice(0, middle);
+
+  for(let i = arr.length - 1; i >= middle; i--){
+      result.push(arr[i]);
+  }
+
+  return result;
+}
+
+console.log(antithesis(backtracks))
+
+
+
+
 </script>
 </html>
